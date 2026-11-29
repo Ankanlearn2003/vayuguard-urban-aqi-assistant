@@ -4,7 +4,7 @@
 
 VayuGuard AI is a GenAI-powered Urban Air Quality Assistant that combines **real-time city air quality telemetry** with **personalized low-emission daily routines, indoor smog-defense hacks, and quantified sustainability swaps** for urban families.
 
-- **Live Demo:** `<YOUR_LIVE_STREAMLIT_URL>`
+- **Live Demo:** `https://vayuguard-urban-aqi-assistant-ezabo8pcxwbwfyqxo37baz.streamlit.app/`
 - **Tech Stack:** Python, Streamlit, Google Gemini API (`gemini-2.5-flash`), Open-Meteo Air Quality & Geocoding APIs
 
 ---
@@ -27,7 +27,7 @@ VayuGuard AI is a GenAI-powered Urban Air Quality Assistant that combines **real
 
 ## Local Setup
 ```bash
-git clone [https://github.com/](https://github.com/)<your-username>/vayuguard-urban-aqi-assistant.git
+git clone [https://github.com/](https://github.com/)Ankanlearn2003/vayuguard-urban-aqi-assistant.git
 cd vayuguard-urban-aqi-assistant
 pip install -r requirements.txt
 cp .env.example .env
