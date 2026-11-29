@@ -166,8 +166,8 @@ st.caption(f"Data Source: {aqi_data['source']} • Engine: {plan.get('engine_use
 
 col1, col2, col3, col4, col5 = st.columns(5)
 col1.metric("US AQI", f"{aqi_data['us_aqi']}")
-col2.metric("PM2.5", f"{aqi_data['pm2_5']} ug/m3")
-col3.metric("PM10", f"{aqi_data['pm10']} ug/m3")
+col2.metric("PM2.5 (µg/m³)", f"{aqi_data['pm2_5']}")
+col3.metric("PM10 (µg/m³)", f"{aqi_data['pm10']}")
 col4.metric("Weekly CO2 Saved", f"{plan['impact_summary']['weekly_co2_saved_kg']} kg")
 col5.metric("Indoor PM2.5 Drop", f"-{plan['impact_summary']['indoor_pm25_drop_pct']}%")
 
